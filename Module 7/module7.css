@@ -1,0 +1,105 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #fee7e6;
+}
+
+#title {
+    text-align: center;
+    height: 200px;
+    font-size: 30px;
+    background: #dea193;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1,h2 {
+    color: #4F041C;
+    font-family: 'Lucida Calligraphy';
+}
+h3{
+    color: #4F041C;
+    font-family: 'Lucida Handwriting';
+}
+h4 {
+    color: #4F041C;
+    font-family: 'Lucida Fax';
+}
+p {
+    color: #4F041C;
+    font-family: 'Times New Roman', Times, serif;
+}
+#full {
+    display: flex;
+    justify-content:flex-start;
+    align-items: flex-start;
+    gap: 50px;
+}
+#nav {
+    width: 20%;
+    height: 500px;
+    position: sticky;
+    top: 20px;
+    padding: 10px;
+    text-align: center;
+}
+ul {
+    list-style-type: none;
+    position: sticky;    
+}
+
+ul li {
+    margin-top: 50px;
+    margin-bottom: 100px;
+    
+}
+a {
+    text-decoration: none;
+    padding: 10px;
+    background: #dea193;
+    color: #4F041C;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+    a:hover {
+        color: white;
+        transform: translateY(-5px);
+        box-shadow: 0px 15px 30px rgba(79, 4, 28, 0.2);
+    }
+section {
+    max-width: 950px;
+    width: 100%;
+    margin-bottom: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-left: 2px dotted #4F041C;
+}
+.items {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+
+}
+#item1, #item2, #item3, #item4 {
+    width: 300px;
+    
+}
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background: #dea193;
+}

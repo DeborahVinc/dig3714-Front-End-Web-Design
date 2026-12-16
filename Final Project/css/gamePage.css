@@ -1,0 +1,51 @@
+﻿body {
+    background-color: burlywood;
+    color: rgb(20, 34, 33);
+    margin: 0;
+}
+#headerSection {
+    background-color: darkslategrey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+    height: 150px;
+}
+p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 120px;
+    font-size: 60px;
+}
+
+#clickMe {
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+#exitSection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+    position: fixed;
+    bottom: 30px;
+    left: 45%;
+}
+
+#exitButton {
+    height: 30px;
+    background-color: darkslategrey;
+    border: 3px solid rgb(20, 34, 33);
+    color: burlywood;
+}
+
+    #exitButton:hover {
+        background-color: rgb(20, 34, 33);
+
+    }
+
+    #imageOne:hover, #imageTwo:hover {
+        border: 5px solid rgb(20, 34, 33);
+    }
