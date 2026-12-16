@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Module 8 Assignment</title>
+    <link rel="stylesheet" href="css/module8.css"> 
+</head>
+<body>
+    <!---------------------------------------------------------------------------------------------------------------------------------------------->
+    <div id="top">
+        <div id="title">
+            <h1>Module 8 Topics</h1>
+        </div>
+    </div>
+
+    <!---------------------------------------------------------------------------------------------------------------------------------------------->
+    <div id="main">
+        <!--/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+        <section class="topics">
+            <h2>Colours in CSS</h2>
+            <form>
+                <!--Question-->
+                <p>What is the name of the CSS selector that targets text the user highlights or clicks and drags across the page?</p>
+                <!--Answers-->
+                <input type="radio" name="QuizOneAns" id="highlight" value="A">
+                <label for="highlight">A) ::highlight</label><br>
+                <input type="radio" name="QuizOneAns" id="selected" value="B">
+                <label for="selected">B) ::selected</label><br>
+                <input type="radio" name="QuizOneAns" id="selection" value="C">
+                <label for="selection">C) ::selection</label><br>
+                <input type="radio" name="QuizOneAns" id="text-select" value="D">
+                <label for="text-select">D) ::text-select</label><br>
+            </form>
+        </section>
+        <!--/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+        <section class="topics">
+            <h2>Text Formating with CSS</h2>
+            <form>
+                <!--Question-->
+                <label for="backgroundColour">The CSS property that sets the background colour:</label>
+                <!--Answers-->
+                <select id="backgroundColour" name="backgroundColourProperty">
+                    <option value="" disabled selected>Select a property...</option>
+                    <option value="background-color">background-color</option>
+                    <option value="bg-color">bg-color</option>
+                    <option value="background-colour">background-colour</option>
+                    <option value="background">background</option>
+                </select>
+
+                <!--Question-->
+                <br><br><label for="TextColour">The CSS property that sets the text colour:</label>
+                <!--Answers-->
+                <select id="TextColour" name="TextColourProperty">
+                    <option value="" disabled selected>Select a property...</option>
+                    <option value="text-color">text-color</option>
+                    <option value="color">color</option>
+                    <option value="font-color">font-colour</option>
+                    <option value="background-colour">background-colour</option>
+                </select>
+
+                <!--Question-->
+                <br><br><label for="FontFamily">The CSS property that sets the font for the text:</label>
+                <!--Answers-->
+                <select id="FontFamily" name="FontFamilyProperty">
+                    <option value="" disabled selected>Select a property...</option>
+                    <option value="font-name">font-name</option>
+                    <option value="font-family">font-family</option>
+                    <option value="font-style">font-style</option>
+                    <option value="font-type">font-type</option>
+                </select>
+            </form>
+        </section>
+        <!--/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+        <section class="topics">
+            <h2>Boarders</h2>
+            <form>
+                <!--Question-->
+                <p>Choose all the borders the border-style property allows for?</p>
+                <!--Answers-->
+                <input type="checkbox" id="dotted" name="borderStyles" value="A">
+                <label for="dotted">A) dotted</label><br>
+                <input type="checkbox" id="bold" name="borderStyles" value="B">
+                <label for="bold">B) bold</label><br>
+                <input type="checkbox" id="dashed" name="borderStyles" value="C">
+                <label for="dashed">C) dashed</label><br>
+                <input type="checkbox" id="solid" name="borderStyles" value="D">
+                <label for="solid">D) solid</label><br>
+                <input type="checkbox" id="double" name="borderStyles" value="E">
+                <label for="double">E) double</label><br>
+                <input type="checkbox" id="striped" name="borderStyles" value="F">
+                <label for="striped">F) striped</label><br>
+                <input type="checkbox" id="hidden" name="borderStyles" value="G">
+                <label for="hidden">G) hidden</label><br>
+            </form>
+        </section>
+        <!--/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+        <section class="topics">
+            <h2>Background Images</h2>
+            <form>
+                <!--Question-->
+                <label for="backgroundImage">Which CSS property sets the background image for an element by default on the top-left corner of an element, and repeated both vertically and horizontally? </label>
+                <!--Answers-->
+                <br><input type="text" id="backgroundImage" name="backgroundImageProperty">
+            </form>
+        </section>
+        <!--/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////-->
+        <section class="topics">
+            <h2>Styling Forms</h2>
+
+            <form>
+                <!--Question-->
+                <label for="passwordInput">What type of input attribute selector should you use if you want to apply styles exclusively to password fields rather than all input fields?</label>
+                <!--Answers-->
+                <br><input type="text" id="passwordInput" name="passwordInputAttribute">
+
+                <!--Question-->
+                <br><br><label for="paddingAndMargin">Which CSS property is used to add space inside a text field, and which is used to add space outside of them when multiple inputs follow each other?</label>
+                <!--Answers-->
+                <br><input type="text" id="paddingAndMargin" name="paddingProperty">
+
+                <!--Question-->
+                <p>Some browsers automatically add a blue outline around an input field when it is clicked on (gets focus). How can you remove this default behavior in CSS?</p>
+                <!--Answers-->
+                <input type="radio" name="stylingThree" id="outlineNone" value="outline">
+                <label for="outlineNone">A) outline: none;</label>
+                <input type="radio" name="stylingThree" id="borderNone" value="border">
+                <label  for="borderNone">B) border: none;</label>
+                <input type="radio" name="stylingThree" id="outline-colorTransparent" value="outline-color">
+                <label  for="outline-colorTransparent">C) outline-color: transparent;</label>
+                <input type="radio" name="stylingThree" id="focusRemove" value="focus">
+                <label  for="focusRemove">D) focus: remove;</label>
+
+                <!--Question-->
+                <br><br><label for="selector">The CSS selector allows you to change the style of an input field specifically at the exact moment a user clicks inside it or navigates to it: </label>
+                <!--Answers-->
+                <select id="selector" name="stylingSelector">
+                    <option value="" disabled selected>Select a selector...</option>
+                    <option value=":selection">:selection</option>
+                    <option value=":hover">:hover</option>
+                    <option value=":active">:active</option>
+                    <option value=":focus">:focus</option>
+                </select>
+            </form>
+        </section>
+        <div>
+            <button>Submit</button>
+        </div>
+    </div>
+
+    <!---------------------------------------------------------------------------------------------------------------------------------------------->
+    <footer>
+        <p>Deborah Vincent</p>
+        <p>|</p>
+        <p>University of Central Florida</p>
+        <p>|</p>
+        <p>Module 8</p>
+    </footer>
+</body>
+</html>
