@@ -1,4 +1,4 @@
-# dig3716-Front-End-Web-Design
+# dig3714-Front-End-Web-Design
 DIG 3714 Fall 2026 Course Modules
 * **Module 4:** Module 4 - [Live Demo](https://deborahvinc.github.io/dig3714-Front-End-Web-Design/Module_4/module4Assingment.html)
 * **Module 6:** Module 6 – [Live Demo](https://deborahvinc.github.io/dig3714-Front-End-Web-Design/Module_6/module6.html)
